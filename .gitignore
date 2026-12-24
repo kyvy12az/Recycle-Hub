@@ -1,0 +1,63 @@
+# Learn more https://docs.github.com/en/get-started/getting-started-with-git/ignoring-files
+
+# dependencies
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# Native
+/ios/
+/android/
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# macOS
+.DS_Store
+*.pem
+
+# local env files
+.env*.local
+
+# typescript
+*.tsbuildinfo
+.vercel
+
+.rork
+
+.env
+rork-eslint.config.js
+core
+node_modules
+.expo
+
+# yolo-eval
+yolo-eval/.venv-eval/
+yolo-eval/images/
+yolo-eval/labels/
+yolo-eval/*.pt
+yolo-eval/__pycache__/
+yolo-eval/deepeval_yolo_scores.csv
+yolo-eval/deepeval_yolo_summary.json
+# Local Python environments and diagnostics
+.venv/
+__pycache__/
+ai-server/debug_frame.jpg
+/eas-build-log.txt
+/eas-log-raw.bin
+/FULL_PREBUILD_REPORT.txt

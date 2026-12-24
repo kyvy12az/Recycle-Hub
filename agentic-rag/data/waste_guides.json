@@ -1,0 +1,1622 @@
+[
+  {
+    "id": "plastic-bottle-preparation",
+    "title": "Chuẩn bị chai nhựa trước khi thu gom",
+    "material": "plastic",
+    "content": "Với chai nước uống bằng nhựa, tháo nắp, đổ phần nước còn lại rồi thu gọn chai để giảm thể tích.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.2.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "plastic-cups-and-basins",
+    "title": "Phân loại ly, chậu và thau nhựa",
+    "material": "plastic",
+    "content": "Ly, cốc, chậu và thau nhựa thuộc nhóm nhựa thải trong hướng dẫn. Dọn hết phần chứa bên trong trước khi phân loại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.2.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "plastic-bags-film",
+    "title": "Kiểm tra nơi nhận túi ni lông và màng nhựa",
+    "material": "plastic",
+    "content": "Túi ni lông và màng bọc nhựa có thể cần kênh thu gom riêng. Hỏi đơn vị thu gom tại địa phương xem họ có nhận các loại này trước khi giao.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Plastics — Plastic bags, wraps and films",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "paper-cardboard-preparation",
+    "title": "Xếp gọn thùng carton và bìa giấy",
+    "material": "paper",
+    "content": "Lấy hết đồ còn trong thùng carton rồi ép phẳng để giảm chỗ chứa. Có thể phân loại chung với giấy và bìa sạch theo hướng dẫn.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.1.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "paper-cups-liquid",
+    "title": "Xử lý ly và hộp giấy còn chất lỏng",
+    "material": "paper",
+    "content": "Đổ hết nước hoặc đồ uống còn trong ly, hộp giấy trước khi phân loại. Thu gọn bao bì để giảm thể tích.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.1.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "paper-takeout-food-residue",
+    "title": "Hộp giấy đựng thức ăn còn bám cặn",
+    "material": "paper",
+    "content": "Gạt phần thức ăn còn sót khỏi hộp giấy. Nếu hộp vẫn bám nhiều thức ăn, hỏi đơn vị thu gom xem họ có tiếp nhận trước khi gộp với giấy sạch.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Paper/Cardboard — Paper and cardboard takeout containers",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "metal-beverage-cans",
+    "title": "Chuẩn bị vỏ lon bia và lon nước ngọt",
+    "material": "metal",
+    "content": "Đổ phần đồ uống còn lại khỏi lon kim loại rồi thu gọn để giảm thể tích trước khi phân loại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.3.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "metal-kitchenware",
+    "title": "Phân loại xoong nồi kim loại cũ",
+    "material": "metal",
+    "content": "Lấy hết thực phẩm hoặc vật còn trong xoong, nồi và ấm kim loại. Xếp riêng những món có cạnh sắc để hạn chế gây thương tích khi thu gom.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.3.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "glass-bottles-and-jars",
+    "title": "Chuẩn bị chai lọ thủy tinh nguyên vẹn",
+    "material": "glass",
+    "content": "Tháo nắp và lấy hết phần còn chứa trong chai, lọ thủy tinh đựng đồ uống hoặc thực phẩm. Xếp gọn để hạn chế va chạm và rơi vỡ.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.4.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "glass-vases-reuse",
+    "title": "Tái sử dụng bình hoa và đồ trang trí thủy tinh",
+    "material": "glass",
+    "content": "Lấy hết vật hoặc chất lỏng bên trong bình. Bình hoa, đồ trang trí bằng thủy tinh hoặc pha lê còn nguyên vẹn có thể được giữ lại để dùng tiếp.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.4.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "glass-ceramic-distinction",
+    "title": "Phân loại bát sứ và đồ gốm vỡ",
+    "material": "residual",
+    "content": "Bát sứ và đồ gốm thuộc nhóm chất thải sinh hoạt còn lại trong hướng dẫn. Gom gọn các mảnh để hạn chế rơi vãi khi thu gom.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.5",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "da-nang-thang-truong-household-sorting",
+    "title": "Phân loại và tập kết rác sinh hoạt tại Thăng Trường",
+    "material": "mixed",
+    "content": "Tại xã Thăng Trường, tách rác hữu cơ, vật liệu tái chế và rác còn lại. Đựng rác sinh hoạt trong bao phù hợp, buộc kín và mang đến đúng nơi, đúng giờ địa phương quy định.",
+    "source_title": "Tăng cường tuyên truyền thu gom, tập kết và phân loại rác thải đúng quy định",
+    "source_url": "https://thangtruong.danang.gov.vn/chi-tiet-tin/group/113/nid/416965/tang-cuong-tuyen-truyen-thu-gom-tap-ket-va-phan-loai-rac-thai-dung-quy-dinh",
+    "source_section": "Hướng dẫn phân loại và tập kết rác sinh hoạt",
+    "source_scope": "Xã Thăng Trường, Đà Nẵng"
+  },
+  {
+    "id": "reusable-clothes",
+    "title": "Quần áo cũ còn sạch",
+    "material": "textile",
+    "content": "Ưu tiên dùng lại quần áo còn sạch và thu gọn trước khi bàn giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.5.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "wooden-household-items",
+    "title": "Đồ gia dụng bằng gỗ",
+    "material": "wood",
+    "content": "Tận dụng đồ gỗ còn nguyên. Thu gọn đồ hỏng trước khi gửi tái chế.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.6.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "used-tires-and-tubes",
+    "title": "Săm và lốp xe cũ",
+    "material": "rubber",
+    "content": "Bó hoặc xếp gọn săm và lốp đã qua sử dụng trước khi bàn giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.7.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "small-electronics-intact",
+    "title": "Điện thoại và thiết bị điện tử nhỏ",
+    "material": "electronics",
+    "content": "Giữ nguyên thiết bị điện tử nhỏ khi bàn giao và tránh tháo linh kiện.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.8.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "large-appliances-intact",
+    "title": "Tủ lạnh và máy giặt cũ",
+    "material": "electronics",
+    "content": "Giữ nguyên thiết bị gia dụng cỡ lớn khi giao để thu gom.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.8.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "food-waste-sealed",
+    "title": "Đựng thức ăn thừa chờ thu gom",
+    "material": "organic",
+    "content": "Dùng vật chứa kín để thức ăn thừa ít rò nước và phát tán mùi.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 2.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "mini-gas-canister",
+    "title": "Bình gas mini đã dùng",
+    "material": "hazardous",
+    "content": "Phân loại bình gas mini vào nhóm chất thải nguy hại và hỏi nơi tiếp nhận phù hợp.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.1.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "fluorescent-lamps",
+    "title": "Bóng đèn huỳnh quang đã hỏng",
+    "material": "hazardous",
+    "content": "Giữ nguyên bóng đèn huỳnh quang để giảm nguy cơ thủy ngân phát tán.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.1.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "discarded-mattress",
+    "title": "Nệm hỏng và đồ nội thất cồng kềnh",
+    "material": "bulky",
+    "content": "Nệm và ghế hỏng thuộc nhóm rác cồng kềnh. Hỏi đơn vị địa phương về cách giao nhận.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.2.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "used-diapers",
+    "title": "Tã và bỉm đã sử dụng",
+    "material": "residual",
+    "content": "Gói gọn tã đã dùng để tránh rơi vãi và đưa vào nhóm rác còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "an-thang-pesticide-containers",
+    "title": "Bao gói thuốc bảo vệ thực vật ở An Thắng",
+    "material": "hazardous",
+    "content": "Để riêng bao gói thuốc bảo vệ thực vật đã dùng và chuyển giao theo thông báo tại địa phương.",
+    "source_title": "Tuyên truyền thu gom chất thải nguy hại năm 2026",
+    "source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/16/nid/6185/phuong-an-thang-tang-cuong-tuyen-truyen-thu-gom-bao-goi-thuoc-bao-ve-thuc-vat-va-chat-thai-nguy-hai-nam-2-26",
+    "source_section": "Phân loại bao gói đã qua sử dụng",
+    "source_scope": "Phường An Thắng, Đà Nẵng"
+  },
+  {
+    "id": "an-thang-hazardous-collection",
+    "title": "Khi nào giao rác nguy hại tại An Thắng",
+    "material": "hazardous",
+    "content": "Theo dõi thông báo của phường về thời gian và địa điểm tập kết để bàn giao cho đơn vị chuyên trách.",
+    "source_title": "Tuyên truyền thu gom chất thải nguy hại năm 2026",
+    "source_url": "https://khuyennong.danang.gov.vn/chi-tiet-tin/group/16/nid/6185/phuong-an-thang-tang-cuong-tuyen-truyen-thu-gom-bao-goi-thuoc-bao-ve-thuc-vat-va-chat-thai-nguy-hai-nam-2-26",
+    "source_section": "Tập kết theo thông báo",
+    "source_scope": "Phường An Thắng, Đà Nẵng"
+  },
+  {
+    "id": "plastic-resin-symbol",
+    "title": "Số trong tam giác trên đồ nhựa",
+    "material": "plastic",
+    "content": "Số trong tam giác nhận diện loại nhựa. Hỏi đơn vị thu gom có tiếp nhận loại đó.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Plastics — Resin identification codes",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "plastic-food-container-residue",
+    "title": "Hộp nhựa còn cặn thức ăn",
+    "material": "plastic",
+    "content": "Nếu nơi thu gom nhận loại hộp đó, loại bỏ cặn thức ăn trước khi giao.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Plastics — Containers with food residue",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "broken-glass-shards",
+    "title": "Mảnh thủy tinh vỡ",
+    "material": "glass",
+    "content": "Mảnh sắc có thể làm người thu gom bị thương. Để riêng và hỏi cách bàn giao an toàn.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Glass — Broken glass",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "glass-bottle-colors",
+    "title": "Chai thủy tinh khác màu",
+    "material": "glass",
+    "content": "Việc tách chai thủy tinh theo màu phụ thuộc quy trình của đơn vị tiếp nhận.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Glass — Glass colors and types",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "aluminum-foil-food-residue",
+    "title": "Giấy bạc nhôm đã dùng",
+    "material": "metal",
+    "content": "Bỏ thức ăn bám trên giấy bạc rồi kiểm tra nơi thu gom có nhận lá nhôm mỏng.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Aluminum — Aluminum foil",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "crushing-aluminum-cans",
+    "title": "Có cần ép dẹt lon nhôm không",
+    "material": "metal",
+    "content": "Một số máy phân loại khó nhận diện lon ép dẹt. Hỏi đơn vị nhận trước khi ép.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Aluminum — Crushing cans",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "shredded-paper",
+    "title": "Giấy vụn từ máy hủy giấy",
+    "material": "paper",
+    "content": "Hỏi nơi thu gom có nhận giấy cắt vụn trước khi gom chung với giấy nguyên tờ.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Paper/Cardboard — Shredded paper",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "laminated-gift-wrap",
+    "title": "Giấy gói quà bóng hoặc phủ màng",
+    "material": "paper",
+    "content": "Giấy gói có lớp phủ có thể khó tái chế. Có thể giữ lại dùng tiếp nếu còn nguyên.",
+    "source_title": "US EPA — How Do I Recycle Common Recyclables",
+    "source_url": "https://www.epa.gov/recycle/how-do-i-recycle-common-recyclables",
+    "source_section": "Paper/Cardboard — Gift wrap",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "sealed-device-battery",
+    "title": "Thiết bị có pin sạc gắn liền",
+    "material": "electronics",
+    "content": "Chuyển nguyên thiết bị đến nơi nhận đồ điện tử và tránh cạy pin.",
+    "source_title": "US EPA — Used Household Batteries",
+    "source_url": "https://www.epa.gov/recycle/used-household-batteries",
+    "source_section": "Rechargeable Batteries — Non-removable batteries",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "damaged-lithium-battery",
+    "title": "Pin lithium bị hỏng",
+    "material": "hazardous",
+    "content": "Liên hệ nhà sản xuất hoặc nơi thu gom chuyên trách để hỏi cách xử lý pin bị hỏng.",
+    "source_title": "US EPA — Used Household Batteries",
+    "source_url": "https://www.epa.gov/recycle/used-household-batteries",
+    "source_section": "Rechargeable Batteries — Damaged lithium-ion batteries",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "intact-rechargeable-battery",
+    "title": "Pin sạc rời còn nguyên chờ thu gom",
+    "material": "hazardous",
+    "content": "Giữ từng viên pin riêng để tránh các cực chạm nhau trong lúc chờ bàn giao.",
+    "source_title": "US EPA — Used Household Batteries",
+    "source_url": "https://www.epa.gov/recycle/used-household-batteries",
+    "source_section": "Rechargeable Batteries — Handling precautions",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "car-lead-acid-battery",
+    "title": "Ắc quy chì của ô tô",
+    "material": "hazardous",
+    "content": "Hỏi điểm thu hồi ắc quy hoặc đơn vị xử lý chuyên trách về cách bàn giao.",
+    "source_title": "US EPA — Used Household Batteries",
+    "source_url": "https://www.epa.gov/recycle/used-household-batteries",
+    "source_section": "Automotive Batteries — Lead-acid batteries",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "electronics-personal-data",
+    "title": "Xóa dữ liệu trước khi giao đồ điện tử",
+    "material": "electronics",
+    "content": "Xóa thông tin cá nhân khỏi điện thoại hoặc máy tính trước khi đem tặng hay tái chế.",
+    "source_title": "US EPA — Electronics Donation and Recycling",
+    "source_url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+    "source_section": "Before Donating or Recycling Your Used Electronics",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "electronics-takeback-channel",
+    "title": "Tìm chương trình thu hồi đồ điện tử",
+    "material": "electronics",
+    "content": "Hỏi nhà sản xuất hoặc nhà bán lẻ có chương trình thu hồi đúng loại thiết bị bạn đang có.",
+    "source_title": "US EPA — Electronics Donation and Recycling",
+    "source_url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+    "source_section": "Where to Donate or Recycle",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "working-electronics-reuse",
+    "title": "Thiết bị điện tử vẫn còn hoạt động",
+    "material": "electronics",
+    "content": "Cân nhắc chuyển thiết bị còn hoạt động cho người có thể tiếp tục sử dụng.",
+    "source_title": "US EPA — Electronics Donation and Recycling",
+    "source_url": "https://www.epa.gov/recycle/electronics-donation-and-recycling",
+    "source_section": "Electronics Donation and Recycling",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "coffee-grounds-compost",
+    "title": "Bã cà phê để ủ phân",
+    "material": "organic",
+    "content": "Có thể cho bã cà phê vào đống ủ gia đình và phối với vật liệu khô như lá khô.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "vegetable-peels-compost",
+    "title": "Vỏ rau củ để ủ phân",
+    "material": "organic",
+    "content": "Vỏ rau củ là nguyên liệu ẩm phù hợp để phối với nguyên liệu khô khi ủ phân.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "dry-leaves-compost",
+    "title": "Dùng lá khô trong đống ủ",
+    "material": "organic",
+    "content": "Lá khô bổ sung vật liệu giàu carbon cho đống ủ.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "eggshells-compost",
+    "title": "Vỏ trứng có thể ủ phân không",
+    "material": "organic",
+    "content": "Vỏ trứng có thể dùng trong đống ủ tại nhà. Hỏi địa phương về cách phân loại nếu giao thu gom.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "meat-fish-compost",
+    "title": "Thịt, cá và xương trong đống ủ",
+    "material": "organic",
+    "content": "Tránh cho thịt, cá và xương vào đống ủ gia đình vì chúng có thể thu hút động vật.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Avoid Adding to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "dairy-oil-compost",
+    "title": "Sữa và dầu mỡ trong đống ủ",
+    "material": "organic",
+    "content": "Để sản phẩm từ sữa, dầu và mỡ ra ngoài đống ủ tại nhà.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Avoid Adding to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compostable-packaging-industrial",
+    "title": "Bao bì ghi có thể ủ phân",
+    "material": "organic",
+    "content": "Một số bao bì cần điều kiện ủ công nghiệp. Hỏi cơ sở ủ có nhận đúng sản phẩm.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Avoid Adding to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "backyard-compost-site",
+    "title": "Chọn chỗ đặt thùng ủ tại nhà",
+    "material": "organic",
+    "content": "Chọn vị trí dễ tiếp cận, thoát nước tốt và gần nguồn nước để điều chỉnh độ ẩm.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "Steps for Backyard Composting",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "drink-carton-multilayer",
+    "title": "Hộp sữa giấy có lớp lót",
+    "material": "paper",
+    "content": "Nếu đơn vị thu gom nhận hộp đồ uống nhiều lớp, đổ hết đồ uống, tráng rồi ép gọn.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Beverage carton",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "thermal-paper-receipts",
+    "title": "Biên lai và giấy in nhiệt",
+    "material": "paper",
+    "content": "Singapore có chương trình nhận biên lai in nhiệt. Hỏi nơi thu gom tại địa phương trước khi gộp vào giấy tái chế.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Receipts",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "molded-paper-egg-trays",
+    "title": "Khay trứng bằng giấy ép",
+    "material": "paper",
+    "content": "Giữ khay giấy ép sạch. Xác nhận nơi tiếp nhận có thu gom loại này.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Egg trays",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "toilet-roll-tubes",
+    "title": "Lõi giấy vệ sinh đã dùng hết",
+    "material": "paper",
+    "content": "Lõi giấy cứng còn sạch có thể giao cho chương trình nhận loại giấy này.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Toilet roll tube",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "glitter-paper-crafts",
+    "title": "Giấy thủ công rắc kim tuyến",
+    "material": "paper",
+    "content": "Kim tuyến khó tách khỏi nền giấy khi tái chế. Kiểm tra trước khi gộp với giấy thường.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Glitter paper and crayon drawings",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "used-tissues",
+    "title": "Khăn giấy đã dùng",
+    "material": "residual",
+    "content": "Để khăn giấy đã dùng riêng khỏi nhóm giấy sạch mang đi tái chế.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Tissue paper",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "shoes-and-bags-donation",
+    "title": "Giày và túi còn dùng được",
+    "material": "textile",
+    "content": "Giữ giày, túi sạch và khô để chuyển cho kênh quyên góp hoặc bán lại.",
+    "source_title": "Singapore NEA — Donation, Resale and Repair Channels",
+    "source_url": "https://www.nea.gov.sg/our-services/waste-management/donation-resale-and-repair-channels//",
+    "source_section": "Reuse channels — In Good Condition",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "reusable-soft-toys",
+    "title": "Thú bông còn tốt",
+    "material": "mixed",
+    "content": "Tìm kênh nhận lại đồ chơi và kiểm tra họ có nhận thú bông bạn định giao.",
+    "source_title": "Singapore NEA — Donation, Resale and Repair Channels",
+    "source_url": "https://www.nea.gov.sg/our-services/waste-management/donation-resale-and-repair-channels//",
+    "source_section": "Reuse channels — In Good Condition",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "repair-small-appliances",
+    "title": "Đồ gia dụng nhỏ còn sửa được",
+    "material": "mixed",
+    "content": "Hỏi nơi sửa chữa xem đồ gia dụng nhỏ còn có thể sửa để tiếp tục dùng.",
+    "source_title": "Singapore NEA — Donation, Resale and Repair Channels",
+    "source_url": "https://www.nea.gov.sg/our-services/waste-management/donation-resale-and-repair-channels//",
+    "source_section": "Repair channels",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "tissue-box-plastic-window",
+    "title": "Hộp khăn giấy có miếng nhựa",
+    "material": "paper",
+    "content": "Tách miếng nhựa khỏi hộp rồi ép phẳng phần giấy.",
+    "source_title": "WRAP Recycle Now — Things you might not know can be recycled",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/what-can-be-recycled",
+    "source_section": "Recycling from the bedroom",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "shipping-box-tape",
+    "title": "Băng keo trên thùng giao hàng",
+    "material": "paper",
+    "content": "Gỡ băng keo đóng gói trước khi ép phẳng thùng hàng.",
+    "source_title": "WRAP Recycle Now — Things you might not know can be recycled",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/what-can-be-recycled",
+    "source_section": "Recycling from the living room",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "mirrors-separate-from-bottles",
+    "title": "Gương cũ có đi chung với chai lọ không",
+    "material": "glass",
+    "content": "Gương có nhiều lớp vật liệu. Hỏi điểm thu gom về kênh nhận gương.",
+    "source_title": "WRAP Recycle Now — Tips to reduce recycling contamination",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/recycling-contamination",
+    "source_section": "Glass contamination — Mirrors",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "heat-resistant-cookware-glass",
+    "title": "Hộp và đĩa thủy tinh chịu nhiệt",
+    "material": "glass",
+    "content": "Thủy tinh chịu nhiệt có nhiệt độ nóng chảy khác chai lọ. Hỏi nơi thu gom về cách giao riêng.",
+    "source_title": "WRAP Recycle Now — Tips to reduce recycling contamination",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/recycling-contamination",
+    "source_section": "Glass contamination — Pyrex",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "drinking-glass-vs-container",
+    "title": "Ly uống nước bằng thủy tinh",
+    "material": "glass",
+    "content": "Ly thủy tinh có thể cần kênh tiếp nhận khác chai lọ. Hỏi đơn vị thu gom trước khi gộp chung.",
+    "source_title": "WRAP Recycle Now — Tips to reduce recycling contamination",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/recycling-contamination",
+    "source_section": "Glass contamination — Drinking glasses",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "plastic-toothpaste-tubes",
+    "title": "Tuýp kem đánh răng bằng nhựa",
+    "material": "plastic",
+    "content": "Một số hệ thống nhận tuýp nhựa. Kiểm tra nơi thu gom có tiếp nhận đúng loại tuýp.",
+    "source_title": "WRAP Recycle Now — Tips to reduce recycling contamination",
+    "source_url": "https://www.recyclenow.com/how-to-recycle/recycling-contamination",
+    "source_section": "Toothpaste tubes",
+    "source_scope": "Tham khảo từ Vương quốc Anh"
+  },
+  {
+    "id": "rubber-toy-reuse",
+    "title": "Đồ chơi cao su đã cũ",
+    "material": "rubber",
+    "content": "Giữ lại đồ còn nguyên để dùng tiếp. Với đồ hỏng, thu gọn và hỏi nơi tiếp nhận cao su.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.7.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "curtains-bednets-reuse",
+    "title": "Rèm vải và màn ngủ cũ",
+    "material": "textile",
+    "content": "Rèm và màn còn sạch có thể dùng lại. Gấp gọn trước khi chuyển giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 1.5.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "seafood-preparation-scraps",
+    "title": "Đầu tôm và phần cá bỏ đi sau sơ chế",
+    "material": "organic",
+    "content": "Đây là rác thực phẩm. Chứa kín để tránh nước rỉ và mùi trong lúc chờ thu gom.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 2.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "chemical-contaminated-rags",
+    "title": "Giẻ lau dính dầu công nghiệp",
+    "material": "hazardous",
+    "content": "Tách giẻ dính dầu công nghiệp khỏi vải tái sử dụng. Chứa riêng để hạn chế phát tán chất bẩn và hỏi đơn vị thu gom phù hợp.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.1.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "household-sharp-needles",
+    "title": "Kim tiêm đã sử dụng",
+    "material": "hazardous",
+    "content": "Tách riêng kim tiêm và chứa trong vật đựng bảo vệ khỏi đầu nhọn. Liên hệ đơn vị y tế hoặc thu gom chuyên trách để hỏi cách bàn giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.1.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "mercury-thermometer",
+    "title": "Nhiệt kế thủy ngân cần bỏ",
+    "material": "hazardous",
+    "content": "Giữ nhiệt kế nguyên vẹn và để riêng khi chờ giao cho nơi nhận chất thải nguy hại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.1.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "large-metal-door-frames",
+    "title": "Khung cửa kim loại tháo từ nhà",
+    "material": "bulky",
+    "content": "Khung lớn thuộc nhóm cồng kềnh. Nếu đã tháo rời thì phân loại các phần theo vật liệu tương ứng.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.2.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "large-tree-stump",
+    "title": "Gốc cây lớn sau khi dọn vườn",
+    "material": "bulky",
+    "content": "Xếp gốc cây lớn vào nhóm cồng kềnh và thu gọn trước khi giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.2.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "hard-nut-shells",
+    "title": "Vỏ hạt mắc ca và óc chó",
+    "material": "residual",
+    "content": "Hướng dẫn xếp các vỏ hạt cứng này vào nhóm chất thải còn lại. Gom gọn trước khi giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "rattan-and-bamboo-mats",
+    "title": "Chiếu tre, chiếu cói đã hỏng",
+    "material": "residual",
+    "content": "Thu gọn chiếu hỏng để xếp vào nhóm rác sinh hoạt còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "sugarcane-and-corn-residue",
+    "title": "Bã mía và lõi ngô sau khi ăn",
+    "material": "residual",
+    "content": "Khi phân loại để thu gom theo hướng dẫn, gom gọn bã mía và lõi ngô vào nhóm chất thải còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "pet-waste-sealed",
+    "title": "Chất thải của thú cưng",
+    "material": "residual",
+    "content": "Chứa kín phân thú cưng để tránh rò rỉ và phát tán mùi trong lúc chờ thu gom.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.2",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "gum-and-cigarette-filters",
+    "title": "Bã kẹo cao su và đầu lọc thuốc lá",
+    "material": "residual",
+    "content": "Gom gọn vào nhóm rác còn lại để tránh vương vãi.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "used-wet-wipes",
+    "title": "Khăn ướt sau khi sử dụng",
+    "material": "residual",
+    "content": "Gom khăn ướt đã dùng vào rác còn lại và chứa gọn để tránh rơi vãi.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "old-toothbrush",
+    "title": "Bàn chải đánh răng cũ",
+    "material": "residual",
+    "content": "Gom bàn chải đã dùng vào nhóm nhựa thải khác còn lại theo hướng dẫn.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.4",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "hard-seafood-shells",
+    "title": "Vỏ sò, ốc và hải sản cứng",
+    "material": "residual",
+    "content": "Gom vỏ cứng gọn để không rơi vãi khi chuyển giao nhóm rác còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.5",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "concrete-demolition-debris",
+    "title": "Bê tông và vữa từ phá dỡ",
+    "material": "construction",
+    "content": "Xếp bê tông và vữa tháo dỡ vào nhóm phế thải xây dựng. Hỏi đơn vị thu gom về nơi tiếp nhận.",
+    "source_title": "Quản lý chất thải rắn và vệ sinh môi trường",
+    "source_url": "https://danang.gov.vn/vi/web/dng/w/hien-trang-quan-ly-chat-thai-ran",
+    "source_section": "Chất thải rắn xây dựng",
+    "source_scope": "Đà Nẵng"
+  },
+  {
+    "id": "excavated-soil",
+    "title": "Đất đá từ đào móng",
+    "material": "construction",
+    "content": "Đất đá đào móng là chất thải xây dựng. Xác nhận nơi tiếp nhận riêng với đơn vị phụ trách công trình.",
+    "source_title": "Quản lý chất thải rắn và vệ sinh môi trường",
+    "source_url": "https://danang.gov.vn/vi/web/dng/w/hien-trang-quan-ly-chat-thai-ran",
+    "source_section": "Chất thải rắn xây dựng",
+    "source_scope": "Đà Nẵng"
+  },
+  {
+    "id": "construction-steel-offcuts",
+    "title": "Sắt thép rời từ công trình",
+    "material": "metal",
+    "content": "Tách phần sắt thép có thể thu hồi khỏi gạch, vữa và bê tông khi phân loại phế thải.",
+    "source_title": "Quản lý chất thải rắn và vệ sinh môi trường",
+    "source_url": "https://danang.gov.vn/vi/web/dng/w/hien-trang-quan-ly-chat-thai-ran",
+    "source_section": "Chất thải rắn xây dựng",
+    "source_scope": "Đà Nẵng"
+  },
+  {
+    "id": "nam-phuoc-construction-pickup",
+    "title": "Thu gom xà bần khi sửa nhà ở Nam Phước",
+    "material": "construction",
+    "content": "Liên hệ đơn vị cung ứng dịch vụ để thỏa thuận thu gom. Tránh tự tập kết xà bần ở vỉa hè hoặc khu đất trống.",
+    "source_title": "Phân loại rác tại nguồn ở Nam Phước",
+    "source_url": "https://namphuoc.danang.gov.vn/chi-tiet-tin/group/113/nid/4723/vi-mot-da-nang-xanh--sach--dep-hay-bat-dau-tu-hanh-dong-phan-loai-rac-tai-nguon",
+    "source_section": "Rác cồng kềnh và phế thải xây dựng",
+    "source_scope": "Xã Nam Phước, Đà Nẵng"
+  },
+  {
+    "id": "collection-materials-checklist",
+    "title": "Lập danh mục rác với bên thu mua",
+    "material": "mixed",
+    "content": "Hỏi bên thu mua họ nhận những vật liệu gì, rồi dùng danh mục đó để tổ chức thu gom riêng tại nguồn.",
+    "source_title": "Sổ tay truyền thông phân loại rác tại nguồn",
+    "source_url": "https://mattran.danang.gov.vn/Portals/0/2_So%20tay%20truyen%20thong%20PLR_QNam_IN%20phat%20hanh.pdf",
+    "source_section": "Chất thải có khả năng tái sử dụng, tái chế",
+    "source_scope": "Tài liệu truyền thông Quảng Nam"
+  },
+  {
+    "id": "metal-coffee-pods",
+    "title": "Viên cà phê dùng một lần bằng kim loại",
+    "material": "metal",
+    "content": "New York có nhận viên cà phê vỏ kim loại. Xác định vật liệu vỏ và hỏi điểm thu gom tại địa phương trước khi giao.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Metal",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "wire-clothing-hangers",
+    "title": "Móc áo dây kim loại",
+    "material": "metal",
+    "content": "Một số chương trình phân loại móc dây vào nhóm kim loại. Hỏi nơi thu gom có nhận móc dây rời.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Metal",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "hardware-fasteners",
+    "title": "Ốc vít và bản lề kim loại",
+    "material": "metal",
+    "content": "Ốc vít và bản lề có thể được tiếp nhận cùng phụ kiện kim loại ở chương trình phù hợp. Hỏi đơn vị nhận cách gom đồ nhỏ.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Metal",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "empty-paint-cans",
+    "title": "Vỏ lon sơn đã hết",
+    "material": "metal",
+    "content": "Nơi thu gom có thể có tuyến riêng cho lon kim loại đã hết sơn. Nếu lon vẫn còn sơn, hỏi kênh xử lý chất thải đặc thù.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Metal",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "metal-jar-lids",
+    "title": "Nắp kim loại của hũ thực phẩm",
+    "material": "metal",
+    "content": "Hỏi nơi tiếp nhận có thu gom nắp kim loại rời và xếp vào nhóm nào.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Metal",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "window-glass-panels",
+    "title": "Kính cửa sổ đã tháo",
+    "material": "glass",
+    "content": "Kính cửa sổ thường cần hỏi tuyến thu gom riêng, vì một số chương trình thủy tinh chỉ nhận chai và lọ.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Glass",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "prescription-eyeglasses",
+    "title": "Kính mắt hỏng",
+    "material": "glass",
+    "content": "Chương trình thu hồi chai lọ có thể loại kính mắt. Kiểm tra kênh nhận kính riêng nếu cần bỏ.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Glass",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "glass-table-top",
+    "title": "Mặt bàn bằng kính",
+    "material": "glass",
+    "content": "Hỏi nơi thu gom đồ cồng kềnh về mặt bàn kính và cách chuẩn bị theo kích thước.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Glass",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "rigid-plastic-toys",
+    "title": "Đồ chơi nhựa cứng bị hỏng",
+    "material": "plastic",
+    "content": "Nếu nơi thu gom tiếp nhận nhựa cứng, kiểm tra họ có nhận đồ chơi và cách tách pin tháo rời được.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Plastic",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "clear-acetate-boxes",
+    "title": "Hộp nhựa trong từ bao bì sản phẩm",
+    "material": "plastic",
+    "content": "Kiểm tra hộp có thành cứng và hỏi nơi thu gom có nhận hộp nhựa trong loại này.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "Plastic",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "old-sports-balls",
+    "title": "Bóng thể thao xì hơi hoặc hỏng",
+    "material": "residual",
+    "content": "New York không nhận bóng thể thao trong luồng tái chế hộ gia đình. Hỏi đơn vị tại địa phương về cách bỏ.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "cd-dvd-and-vhs",
+    "title": "Đĩa CD, DVD và băng VHS",
+    "material": "residual",
+    "content": "Để riêng đĩa và băng cũ khi phân loại. Hỏi điểm thu gom có kênh tiếp nhận các vật dụng này.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "single-serving-condiment-sachets",
+    "title": "Gói tương và gia vị nhỏ dùng một lần",
+    "material": "plastic",
+    "content": "Gói gia vị nhỏ không thuộc nhóm nhựa cứng trong hướng dẫn New York. Hỏi nơi thu gom về bao bì mềm.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "foam-packing-peanuts",
+    "title": "Hạt xốp chèn hàng",
+    "material": "plastic",
+    "content": "Một số chương trình loại hạt xốp khỏi luồng tái chế thông thường. Hỏi nơi nhận bao bì xốp trước khi giao.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "garden-hose-tangling",
+    "title": "Ống tưới vườn hỏng",
+    "material": "plastic",
+    "content": "Ống mềm dài có thể quấn vào thiết bị phân loại. Kiểm tra tuyến tiếp nhận riêng.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "discarded-window-blinds",
+    "title": "Rèm lá và mành cửa hỏng",
+    "material": "mixed",
+    "content": "Hỏi nơi thu gom về mành cửa vì các bộ phận dài của mành có thể gây vướng trong dây chuyền.",
+    "source_title": "NYC DSNY — Metal, Glass, Plastic, and Cartons",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/metal-glass-plastic-cartons.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "stapled-office-paper",
+    "title": "Tài liệu giấy còn ghim bấm",
+    "material": "paper",
+    "content": "Một số chương trình như New York nhận giấy trắng và giấy màu có ghim bấm nhỏ. Hỏi điểm thu gom về quy cách của họ.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "Mixed paper",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "spiral-notebook-binding",
+    "title": "Vở lò xo bằng kim loại hoặc nhựa",
+    "material": "paper",
+    "content": "Nếu chuyển phần giấy đi tái chế, hỏi nơi thu gom có yêu cầu tách gáy lò xo trước không.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "Mixed paper",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "hardcover-book-cover",
+    "title": "Tách bìa sách bìa cứng",
+    "material": "paper",
+    "content": "Chương trình New York nhận phần giấy sách bìa cứng sau khi bỏ bìa. Hỏi nơi nhận giấy trước khi tách.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "Mixed paper",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "window-envelope-recycling",
+    "title": "Phong bì có ô cửa sổ",
+    "material": "paper",
+    "content": "Phong bì có thể được nhận theo chương trình giấy hỗn hợp. Kiểm tra nơi nhận có yêu cầu gỡ ô cửa sổ nhựa.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "Mixed paper",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "paper-file-folders",
+    "title": "Bìa hồ sơ bằng giấy",
+    "material": "paper",
+    "content": "Bìa kẹp giấy thuộc nhóm bìa trong chương trình New York. Xác nhận cách xử lý phụ kiện kẹp với điểm nhận.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "Cardboard",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "wax-and-parchment-paper",
+    "title": "Giấy sáp và giấy nướng",
+    "material": "residual",
+    "content": "Giấy phủ sáp và giấy nướng có thể bị loại khỏi luồng giấy hỗn hợp. Hỏi điểm thu gom trước khi gộp.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "paper-ice-cream-tubs",
+    "title": "Hộp kem giấy có lớp phủ",
+    "material": "residual",
+    "content": "Chương trình New York loại hộp kem khỏi luồng giấy. Kiểm tra đơn vị thu gom có nhận riêng loại hộp này.",
+    "source_title": "NYC DSNY — Mixed Paper & Cardboard",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/mixed-paper-cardboard.page",
+    "source_section": "What Cannot Be Recycled",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "used-cooking-oil-container",
+    "title": "Dầu ăn đã qua sử dụng",
+    "material": "organic",
+    "content": "Chứa dầu ăn thải trong vật đựng kín, tránh rò rỉ. Hỏi địa phương về kênh tiếp nhận dầu ăn.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "Cooking Oil or Grease",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "full-aerosol-cans",
+    "title": "Bình xịt còn sản phẩm bên trong",
+    "material": "hazardous",
+    "content": "Để riêng bình còn sản phẩm và hỏi kênh thu gom phù hợp trước khi bàn giao.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "SAFE Disposal Events",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "fire-extinguisher-disposal",
+    "title": "Bình chữa cháy hết hạn",
+    "material": "hazardous",
+    "content": "Hỏi nơi nhận bình chữa cháy cũ. Một số chương trình chỉ tiếp nhận trong đợt thu gom đặc biệt.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "SAFE Disposal Events",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "leftover-bleach-cleaner",
+    "title": "Chất tẩy chứa clo còn dư",
+    "material": "hazardous",
+    "content": "Hỏi đơn vị thu gom chất thải đặc thù về sản phẩm tẩy còn dư và điều kiện tiếp nhận.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "SAFE Disposal Events",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "old-glue-and-adhesives",
+    "title": "Keo dán còn thừa trong hộp",
+    "material": "hazardous",
+    "content": "Xác nhận nơi thu gom có nhận keo còn trong bao bì trước khi bàn giao.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "SAFE Disposal Events",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "unused-lawn-fertilizer",
+    "title": "Phân bón vườn còn dư",
+    "material": "hazardous",
+    "content": "Hỏi đơn vị thu gom địa phương về loại phân bón cụ thể và điều kiện giao.",
+    "source_title": "NYC311 — Special Waste Disposal",
+    "source_url": "https://portal.311.nyc.gov/article/?kanumber=KA-01973",
+    "source_section": "SAFE Disposal Events",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "oil-based-paint-leftovers",
+    "title": "Sơn gốc dầu còn thừa",
+    "material": "hazardous",
+    "content": "Liên hệ nơi thu gom chất thải nguy hại để hỏi cách chuyển sơn gốc dầu còn dư.",
+    "source_title": "CalRecycle — Wastes Banned From the Trash",
+    "source_url": "https://calrecycle.ca.gov/homehazwaste/info/",
+    "source_section": "Paints and Solvents",
+    "source_scope": "Tham khảo từ California, Hoa Kỳ"
+  },
+  {
+    "id": "paint-thinner-disposal",
+    "title": "Dung môi pha sơn đã dùng",
+    "material": "hazardous",
+    "content": "Phân riêng dung môi pha sơn và hỏi cơ sở thu gom chất thải nguy hại về quy cách bàn giao.",
+    "source_title": "CalRecycle — Wastes Banned From the Trash",
+    "source_url": "https://calrecycle.ca.gov/homehazwaste/info/",
+    "source_section": "Paints and Solvents",
+    "source_scope": "Tham khảo từ California, Hoa Kỳ"
+  },
+  {
+    "id": "used-antifreeze",
+    "title": "Nước làm mát xe đã thay",
+    "material": "hazardous",
+    "content": "Thu gom riêng nước làm mát cũ và hỏi cơ sở chuyên trách nơi có thể tiếp nhận.",
+    "source_title": "CalRecycle — Wastes Banned From the Trash",
+    "source_url": "https://calrecycle.ca.gov/homehazwaste/info/",
+    "source_section": "Automobile-Related",
+    "source_scope": "Tham khảo từ California, Hoa Kỳ"
+  },
+  {
+    "id": "used-engine-oil-filter",
+    "title": "Lọc dầu động cơ đã qua sử dụng",
+    "material": "hazardous",
+    "content": "Hỏi điểm thu gom dầu động cơ có nhận cả lõi lọc đã tháo hay cần giao riêng.",
+    "source_title": "CalRecycle — Wastes Banned From the Trash",
+    "source_url": "https://calrecycle.ca.gov/homehazwaste/info/",
+    "source_section": "Automobile-Related",
+    "source_scope": "Tham khảo từ California, Hoa Kỳ"
+  },
+  {
+    "id": "old-floor-carpet",
+    "title": "Thảm trải sàn cũ",
+    "material": "textile",
+    "content": "Kiểm tra chương trình nhận thảm riêng khi tuyến thu gom thông thường không nhận.",
+    "source_title": "CalRecycle — Where to Recycle",
+    "source_url": "https://calrecycle.ca.gov/recycle/",
+    "source_section": "Where to Recycle — Carpet",
+    "source_scope": "Tham khảo từ California, Hoa Kỳ"
+  },
+  {
+    "id": "monitors-electronic-waste",
+    "title": "Màn hình máy tính cũ",
+    "material": "electronics",
+    "content": "Xếp màn hình vào nhóm thiết bị điện tử cần kiểm tra điểm thu hồi chuyên dụng.",
+    "source_title": "NYC DSNY — Electronics & E-Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page",
+    "source_section": "Covered Electronic Equipment",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "printers-scanners-fax",
+    "title": "Máy in, máy quét và máy fax cũ",
+    "material": "electronics",
+    "content": "Các thiết bị này có thể thuộc chương trình thu hồi điện tử. Xác nhận model trước khi giao.",
+    "source_title": "NYC DSNY — Electronics & E-Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/electronics.page",
+    "source_section": "Covered Electronic Equipment",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "natural-holiday-tree",
+    "title": "Cây thông tự nhiên sau lễ",
+    "material": "organic",
+    "content": "Tháo đèn, dây trang trí và chân đế trước khi chuyển nguyên liệu cây cho kênh thu gom phù hợp.",
+    "source_title": "NYC DSNY — Plant, Leaf, and Yard Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+    "source_section": "Christmas Trees and Wreaths",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "artificial-holiday-tree",
+    "title": "Cây thông nhựa nhiều bộ phận",
+    "material": "mixed",
+    "content": "Kiểm tra cách giao cây giả. Nếu tháo được chân đế kim loại, hỏi nơi thu gom có nhận phần đế riêng.",
+    "source_title": "NYC DSNY — Plant, Leaf, and Yard Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+    "source_section": "Artificial Trees",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "natural-wreath-decoration",
+    "title": "Vòng lá thật có khung và dây",
+    "material": "organic",
+    "content": "Tách khung và dây khỏi phần lá trước khi chuyển phần thực vật cho điểm nhận.",
+    "source_title": "NYC DSNY — Plant, Leaf, and Yard Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+    "source_section": "Christmas Trees and Wreaths",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "cut-flowers-organics",
+    "title": "Hoa cắt cành đã héo",
+    "material": "organic",
+    "content": "Hoa và cành mềm có thể đi vào tuyến thu gom hữu cơ nếu chương trình địa phương tiếp nhận.",
+    "source_title": "NYC DSNY — Plant, Leaf, and Yard Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+    "source_section": "Curbside Composting",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "commercial-landscaping-waste",
+    "title": "Rác từ dịch vụ chăm sóc cảnh quan",
+    "material": "organic",
+    "content": "Hỏi đơn vị làm vườn về cơ sở nhận cỏ và cành phát sinh từ công việc của họ, vì tuyến hộ gia đình có thể không nhận.",
+    "source_title": "NYC DSNY — Plant, Leaf, and Yard Waste",
+    "source_url": "https://www.nyc.gov/site/dsny/collection/get-rid-of/plant-yard-waste.page",
+    "source_section": "Not for Curbside Composting",
+    "source_scope": "Tham khảo từ New York, Hoa Kỳ"
+  },
+  {
+    "id": "check-pantry-before-shopping",
+    "title": "Kiểm tra thực phẩm sẵn có trước khi mua",
+    "material": "organic",
+    "content": "Xem tủ lạnh và tủ đồ khô, ghi món cần dùng sớm rồi mới lập danh sách mua.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Planning and Shopping Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "buy-by-meal-portions",
+    "title": "Mua thực phẩm theo số bữa",
+    "material": "organic",
+    "content": "Ước lượng số bữa ăn tại nhà và ghi lượng cần mua để giảm phần dư.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Planning and Shopping Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "bulk-buying-spoilage",
+    "title": "Cân nhắc gói thực phẩm khuyến mãi lớn",
+    "material": "organic",
+    "content": "Chỉ mua lượng lớn khi có kế hoạch dùng hoặc bảo quản trước lúc thực phẩm hỏng.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Planning and Shopping Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "label-dry-grains",
+    "title": "Ghi ngày cho ngũ cốc trong hộp",
+    "material": "organic",
+    "content": "Dùng hộp kín và ghi tên, ngày lên hộp ngũ cốc để dễ kiểm tra và dùng trước.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "freeze-extra-bread",
+    "title": "Bảo quản bánh mì dư bằng tủ đông",
+    "material": "organic",
+    "content": "Đông lạnh phần bánh mì chưa dùng kịp và ghi nội dung, ngày lên bao.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "label-cooked-leftovers",
+    "title": "Ghi ngày lên phần thức ăn nấu dư",
+    "material": "organic",
+    "content": "Cất thức ăn còn dùng được trong hộp có nhãn ngày để dễ nhận biết và sắp xếp dùng trước.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Cooking and Preparation Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "serve-smaller-portions",
+    "title": "Chia khẩu phần để giảm thức ăn bỏ thừa",
+    "material": "organic",
+    "content": "Nấu và chia phần theo số người ăn để hạn chế thức ăn dư trên đĩa.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Cooking and Preparation Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "use-edible-vegetable-parts",
+    "title": "Tận dụng phần rau củ ăn được",
+    "material": "organic",
+    "content": "Dùng những phần rau củ còn phù hợp để nấu nước dùng hoặc chế biến món khác.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Cooking and Preparation Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "imperfect-produce-shopping",
+    "title": "Rau quả chỉ xấu về hình thức",
+    "material": "organic",
+    "content": "Có thể chọn rau quả chỉ bị lỗi hình dáng nếu vẫn phù hợp sử dụng, để giảm lãng phí.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Planning and Shopping Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "preserve-seasonal-produce",
+    "title": "Bảo quản trái cây theo mùa còn dư",
+    "material": "organic",
+    "content": "Có thể cấp đông hoặc làm mứt từ phần trái cây dư còn dùng được.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Cooking and Preparation Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "clean-paper-shopping-bags",
+    "title": "Túi mua hàng bằng giấy sạch",
+    "material": "paper",
+    "content": "Giữ túi giấy sạch. Có thể dùng lại hoặc chuyển cho điểm nhận loại giấy này.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Paper bag",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "cereal-cardboard-outer-box",
+    "title": "Hộp giấy ngoài của ngũ cốc",
+    "material": "paper",
+    "content": "Tách phần hộp giấy khỏi vật liệu chứa bên trong trước khi phân loại.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Snack outer packaging",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "crayon-coated-drawings",
+    "title": "Tranh giấy tô sáp màu",
+    "material": "paper",
+    "content": "Lớp sáp trên tranh khó tách khỏi giấy. Hỏi điểm nhận giấy trước khi gộp chung.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Crayon drawings",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "disposable-paper-plates",
+    "title": "Đĩa giấy dùng một lần",
+    "material": "residual",
+    "content": "Đĩa giấy đã dùng có thể bám bẩn và bị loại khỏi luồng giấy ở một số chương trình. Hỏi đơn vị thu gom.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Disposable food and drink packaging",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "magazine-donation",
+    "title": "Tạp chí còn đọc được",
+    "material": "paper",
+    "content": "Chuyển tạp chí còn tốt cho người có nhu cầu đọc lại trước khi đưa đi tái chế.",
+    "source_title": "Singapore NEA — Recycling Guide",
+    "source_url": "https://www.nea.gov.sg/docs/default-source/our-services/waste-management/list-of-items-that-are-recyclable-and-not.pdf",
+    "source_section": "Paper — Newspapers, magazines and books",
+    "source_scope": "Tham khảo từ Singapore"
+  },
+  {
+    "id": "compost-green-brown-balance",
+    "title": "Cân bằng vật liệu xanh và nâu trong đống ủ",
+    "material": "organic",
+    "content": "Phối nguyên liệu ẩm giàu nitơ với vật liệu giàu carbon để hỗ trợ quá trình phân hủy.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "Ingredients for Composting",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compost-airflow-base",
+    "title": "Lớp dưới cùng của đống ủ",
+    "material": "organic",
+    "content": "Dùng nguyên liệu nâu thô như cành nhỏ hoặc dăm gỗ làm lớp nền để giúp lưu thông không khí.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "Steps for Backyard Composting",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compost-moisture-check",
+    "title": "Độ ẩm phù hợp của đống ủ",
+    "material": "organic",
+    "content": "Kiểm tra độ ẩm khi trộn. Thêm nước vừa đủ khi vật liệu quá khô.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "Steps for Backyard Composting",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compost-turning",
+    "title": "Đảo vật liệu đang ủ",
+    "material": "organic",
+    "content": "Đảo hỗn hợp định kỳ để đưa không khí vào và trộn các lớp nguyên liệu.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "Steps for Backyard Composting",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compost-diseased-plants",
+    "title": "Cây bị sâu bệnh có đưa vào đống ủ không",
+    "material": "organic",
+    "content": "Tránh cho cây bệnh vào đống ủ gia đình vì đống ủ có thể không đủ nóng.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Avoid Adding to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "compost-treated-wood",
+    "title": "Gỗ sơn hoặc đã xử lý trong đống ủ",
+    "material": "organic",
+    "content": "Tránh đưa gỗ đã sơn hoặc xử lý hóa chất vào đống ủ tại nhà.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Avoid Adding to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "plain-coffee-filters-compost",
+    "title": "Giấy lọc cà phê đã dùng",
+    "material": "organic",
+    "content": "Giấy lọc cà phê là một trong các nguyên liệu có thể cho vào đống ủ gia đình.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "plain-sawdust-compost",
+    "title": "Mùn cưa gỗ chưa xử lý",
+    "material": "organic",
+    "content": "Có thể bổ sung mùn cưa từ gỗ chưa xử lý làm nguyên liệu giàu carbon trong đống ủ.",
+    "source_title": "US EPA — Composting At Home",
+    "source_url": "https://www.epa.gov/recycle/composting-home",
+    "source_section": "What to Add to a Backyard Compost Pile",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "ethylene-fruit-separation",
+    "title": "Để chuối đang chín cách rau củ khác",
+    "material": "organic",
+    "content": "Một số quả như chuối và táo tiết ethylene khi chín, làm nông sản ở gần nhanh chín hơn. Cất riêng khi cần làm chậm quá trình đó.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "wash-berries-before-eating",
+    "title": "Rửa dâu và nho vào lúc nào",
+    "material": "organic",
+    "content": "Đợi tới khi ăn mới rửa dâu hoặc nho để giảm nguy cơ lên mốc khi bảo quản.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "store-potatoes-onions-ventilated",
+    "title": "Nơi cất khoai tây và hành củ",
+    "material": "organic",
+    "content": "Chọn chỗ mát, khô, tối và thông thoáng thay vì để ở nơi ẩm hoặc nhiều ánh sáng.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "leafy-greens-humidity",
+    "title": "Bảo quản rau lá khỏi héo",
+    "material": "organic",
+    "content": "Để rau lá dễ héo trong ngăn giữ ẩm cao của tủ lạnh nếu tủ có ngăn điều chỉnh.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "milk-eggs-fridge-door",
+    "title": "Sữa và trứng trong cánh tủ lạnh",
+    "material": "organic",
+    "content": "Cánh cửa thường ấm hơn các ngăn bên trong. EPA khuyên giữ sữa và trứng ở phần trong tủ để bảo quản tốt hơn.",
+    "source_title": "US EPA — Preventing Wasted Food At Home",
+    "source_url": "https://www.epa.gov/recycle/preventing-wasted-food-home",
+    "source_section": "Storage Tips",
+    "source_scope": "Tham khảo từ Hoa Kỳ"
+  },
+  {
+    "id": "black-ready-meal-tray",
+    "title": "Khay nhựa đen đựng đồ ăn sẵn",
+    "material": "plastic",
+    "content": "North Lanarkshire nhận một số khay nhựa đen sạch. Kiểm tra nơi thu gom của bạn có nhận loại khay này.",
+    "source_title": "North Lanarkshire Council — Green-lidded recycling bin",
+    "source_url": "https://www.northlanarkshire.gov.uk/bins-and-recycling/household-bins-and-recycling/what-goes-my-bin/what-goes-my-green-lidded-recycling-bin",
+    "source_section": "Plastic bottles and trays",
+    "source_scope": "Tham khảo từ North Lanarkshire, Scotland"
+  },
+  {
+    "id": "yogurt-pot-preparation",
+    "title": "Hũ sữa chua bằng nhựa cứng",
+    "material": "plastic",
+    "content": "Nếu đơn vị thu gom nhận hũ nhựa cứng, gạt bỏ phần sữa chua còn lại và làm sạch hũ.",
+    "source_title": "North Lanarkshire Council — Green-lidded recycling bin",
+    "source_url": "https://www.northlanarkshire.gov.uk/bins-and-recycling/household-bins-and-recycling/what-goes-my-bin/what-goes-my-green-lidded-recycling-bin",
+    "source_section": "Plastic bottles and trays",
+    "source_scope": "Tham khảo từ North Lanarkshire, Scotland"
+  },
+  {
+    "id": "spray-bottle-trigger",
+    "title": "Đầu cò của chai xịt nhựa",
+    "material": "plastic",
+    "content": "Một số nơi tiếp nhận thân chai nhưng yêu cầu tháo đầu cò. Hỏi rõ cách phân loại từng phần.",
+    "source_title": "North Lanarkshire Council — Green-lidded recycling bin",
+    "source_url": "https://www.northlanarkshire.gov.uk/bins-and-recycling/household-bins-and-recycling/what-goes-my-bin/what-goes-my-green-lidded-recycling-bin",
+    "source_section": "Spray bottles",
+    "source_scope": "Tham khảo từ North Lanarkshire, Scotland"
+  },
+  {
+    "id": "metallized-crisp-wrapper",
+    "title": "Vỏ snack có lớp ánh kim",
+    "material": "plastic",
+    "content": "Bao bì nhựa phủ ánh kim có thể cần xử lý khác lá nhôm. Xác nhận loại bao bì trước khi gom với kim loại.",
+    "source_title": "North Lanarkshire Council — Green-lidded recycling bin",
+    "source_url": "https://www.northlanarkshire.gov.uk/bins-and-recycling/household-bins-and-recycling/what-goes-my-bin/what-goes-my-green-lidded-recycling-bin",
+    "source_section": "What we are unable to accept",
+    "source_scope": "Tham khảo từ North Lanarkshire, Scotland"
+  },
+  {
+    "id": "empty-deodorant-aerosol",
+    "title": "Lon xịt khử mùi đã hết",
+    "material": "metal",
+    "content": "North Lanarkshire có nhận một số lon xịt đã hết sản phẩm. Hỏi nơi thu gom tại địa phương về đúng loại lon trước khi giao.",
+    "source_title": "North Lanarkshire Council — Green-lidded recycling bin",
+    "source_url": "https://www.northlanarkshire.gov.uk/bins-and-recycling/household-bins-and-recycling/what-goes-my-bin/what-goes-my-green-lidded-recycling-bin",
+    "source_section": "Empty aerosol cans",
+    "source_scope": "Tham khảo từ North Lanarkshire, Scotland"
+  },
+  {
+    "id": "used-cotton-swabs",
+    "title": "Tăm bông và chỉ nha khoa đã dùng",
+    "material": "residual",
+    "content": "Gom tăm bông và chỉ nha khoa đã sử dụng cùng nhóm chất thải sinh hoạt còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "household-coal-ash",
+    "title": "Xỉ than từ sinh hoạt",
+    "material": "residual",
+    "content": "Xỉ than sinh hoạt thuộc nhóm chất thải còn lại. Thu gọn khi lưu chứa để hạn chế rơi vãi.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.5",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "garden-clippings-collection",
+    "title": "Cỏ và cành nhỏ khi dọn vườn",
+    "material": "residual",
+    "content": "Khi giao thu gom theo hướng dẫn, thu gọn cỏ và cành nhỏ từ vườn hộ gia đình vào nhóm chất thải còn lại.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.1",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "disposable-foam-food-boxes",
+    "title": "Hộp xốp đựng thức ăn đã qua sử dụng",
+    "material": "residual",
+    "content": "Hướng dẫn xếp hộp xốp vào nhóm rác sinh hoạt còn lại. Gom gọn trước khi bàn giao.",
+    "source_title": "Hướng dẫn kỹ thuật kèm Công văn 9368/BTNMT-KSONMT",
+    "source_url": "https://anthang.danang.gov.vn/upload/64782/20251001/9368-btnmt-kson_huong_dan_ky_thuat_phan_loai_0f8f9.pdf",
+    "source_section": "Mục 3.3.3",
+    "source_scope": "Việt Nam"
+  },
+  {
+    "id": "bulky-staging-or-authorized-pickup",
+    "title": "Cách chọn kênh giao rác cồng kềnh",
+    "material": "bulky",
+    "content": "Tra điểm tập kết được quy định tại địa phương hoặc hỏi đơn vị có chức năng thu gom, vận chuyển đến nơi xử lý.",
+    "source_title": "Sổ tay truyền thông phân loại rác tại nguồn",
+    "source_url": "https://mattran.danang.gov.vn/Portals/0/2_So%20tay%20truyen%20thong%20PLR_QNam_IN%20phat%20hanh.pdf",
+    "source_section": "Quy trình thu gom chất thải cồng kềnh",
+    "source_scope": "Tài liệu truyền thông Quảng Nam"
+  }
+]

@@ -1,0 +1,98 @@
+{
+  "info": {
+    "name": "DaNang Recycle Hub - Gợi ý bài đăng",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:5000"
+    }
+  ],
+  "item": [
+    {
+      "name": "Tìm theo bán kính",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/listings/suggestions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"material\": \"lon nhôm\",\n  \"origin\": {\n    \"lat\": 16.0678,\n    \"lng\": 108.2208\n  },\n  \"radiusKm\": 5,\n  \"minWeightKg\": 2\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Có mảng listings\", () => pm.expect(pm.response.json().listings).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tìm theo khu vực",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/listings/suggestions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"district\": \"Hải Châu\"\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Có mảng listings\", () => pm.expect(pm.response.json().listings).to.be.an(\"array\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Tọa độ không hợp lệ",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{baseUrl}}/api/listings/suggestions",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"origin\": {\n    \"lat\": 100,\n    \"lng\": 108\n  }\n}"
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));",
+              "pm.test(\"Có thông báo lỗi\", () => pm.expect(pm.response.json().message).to.be.a(\"string\"));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
